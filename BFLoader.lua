@@ -99,6 +99,7 @@ local routes = {
     [6739698191] = {"VD", "https://api.luarmor.net/files/v4/loaders/31abdbb4934675ecaed51c8e72a47c67.lua"},
     [10766972131] = {"ThrowF", "https://api.luarmor.net/files/v4/loaders/9e519b4fdac71e6a33fbab8b511edc21.lua"},
     [7660436108] = {"ACX", "https://api.luarmor.net/files/v4/loaders/f119c0397975b005a2611e1efc15792c.lua"},
+    [10701622575] = {"Steal Anime Pack", "https://api.luarmor.net/files/v4/loaders/88abc953787fe39fd53c370b95eacc49.lua"},
 }
 local route = routes[game.PlaceId] or routes[game.GameId]
 if not route then
