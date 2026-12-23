@@ -105,6 +105,7 @@ local routes = {
     [10776692342] = {"Snipe For Animals", "https://api.luarmor.net/files/v4/loaders/5ef835fba92aaf8f970de25650707c4a.lua"},
     [10774649708] = {"Chop Tree for Egg", "https://api.luarmor.net/files/v4/loaders/bf4b58af20f7077d83d8dc42739bf318.lua"},
     [10773435967] = {"Shinobi Origins", "https://api.luarmor.net/files/v4/loaders/931b143201be6f69962fa1d4b01b6fec.lua"},
+    [10066492989] = {"Eleons", "https://api.luarmor.net/files/v4/loaders/8df32ae995991627f368f4a1b5df826e.lua"},
 }
 local route = routes[game.PlaceId] or routes[game.GameId]
 if not route then
